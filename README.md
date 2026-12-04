@@ -1,20 +1,37 @@
-# CIDS Dental 360 — Dra. Nancy Álvarez Morales
+# CIDS · Centro Integral de Salud — Dra. Nancy Álvarez Morales
 
-Sitio web oficial de **CIDS Dental 360 (Centro Integral de Salud · Vida 360°)** en Villahermosa, Tabasco, México.
+Sitio web de **CIDS Dental 360** en Villahermosa, Tabasco.
 
-- **Sitio publicado en GitHub Pages:** https://letrasyvocesdetabasco.github.io/cids-dental-360/
-- **Especialista:** Dra. Nancy Álvarez Morales — Cirujano Dentista, Especialista en Ortodoncia y Ortopedia Dento-Maxilar (`Céd. Prof. 5853367` · `Céd. Esp. 10993093`).
+- **Publicado en:** https://letrasyvocesdetabasco.github.io/cids-dental-360/
+- **Especialista:** Dra. Nancy Álvarez Morales, Cirujano Dentista, Especialista en Ortodoncia y Ortopedia Dento-Maxilar.
 - **Ubicación:** Calle Agapito Domínguez Canabal #165, Col. Guayabal, Villahermosa, Tabasco.
 
-## Características Técnicas
-- Arquitectura estática limpia (`HTML5` semántico + `CSS` modular con tokens + `JS` ES Modules sin dependencias).
-- Agendador directo y estructurado a WhatsApp (`993 430 2184`) sin necesidad de servidor.
-- Sección interactiva de protocolos seguros para pacientes con condiciones sistémicas (Diabetes, Hipertensión, Cardiopatías, Lupus).
-- Catálogo interactivo filtrable de 12 procedimientos odontológicos + sección destacada de Ortodoncia e Invisalign + ecosistema **Vida 360°**.
-- SEO local (`Schema.org/Dentist`), metadatos OpenGraph para compartir por WhatsApp y mapa funcional de Google Maps.
+## Estructura
+
+| Ruta | Qué es |
+| :--- | :--- |
+| `index.html` | Página única. Los iconos van en un `<svg>` al inicio del `<body>`. |
+| `css/estilos.css` | Todo el estilo. La paleta sale del logotipo (ver `DESIGN.md`). |
+| `js/main.js` | Menú, orientación «¿Qué necesitas hoy?», filtros, formulario y vista previa de WhatsApp. |
+| `assets/marca/` | Logotipo original vectorizado: completo, versión para fondo oscuro, isotipo, icono y las cuatro piezas. |
+| `assets/images/` | Retrato, mapa, imagen ilustrativa del alineador y tarjeta para compartir. |
+
+Sin dependencias ni proceso de compilación: HTML, CSS y JavaScript puros.
+
+## Reglas del contenido
+
+1. **Nada inventado.** Cada dato sale de los volantes, el Facebook, el Instagram o el borrador de la doctora. Si falta un dato, no se rellena: se pregunta.
+2. **El logotipo original manda.** No se sustituye ni se redibuja con otra forma.
+3. Las imágenes que no son del consultorio llevan la leyenda «Imagen ilustrativa».
 
 ## Vista previa local
+
 ```bash
 python3 -m http.server 8765
 ```
-Abrir `http://localhost:8765` en el navegador.
+
+Abrir `http://localhost:8765`.
+
+## Publicar
+
+GitHub Pages sirve la rama `main`. Después de `git push`, comprobar que el sitio responda con el cambio (sube el número de `?v=` en `index.html` si se tocó el CSS o el JS).
